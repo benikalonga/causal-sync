@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Causal Sync</title>
+    <link rel="icon" href="data:,">
+  </head>
+  <body>
+    <header><h1>Causal Sync</h1><p id="state" role="status"></p></header>
+    <div class="network">
+      <canvas id="map" aria-label="Messages travelling between the three replicas"></canvas>
+      <div class="controls">
+        <div id="links" role="group" aria-label="Network links"></div>
+        <div class="sliders">
+          <label>Delay <input id="delay" type="range" min="50" max="4000" step="50" value="600"><span id="delay-out"></span></label>
+          <label>Packet loss <input id="loss" type="range" min="0" max="90" value="0"><span id="loss-out"></span></label>
+          <label>Corruption <input id="corrupt" type="range" min="0" max="90" value="0"><span id="corrupt-out"></span></label>
+        </div>
+        <p id="stats"></p>
+      </div>
+    </div>
+    <main id="replicas"></main>
+    <script type="module" src="/src/ui/main.ts"></script>
+  </body>
+</html>
